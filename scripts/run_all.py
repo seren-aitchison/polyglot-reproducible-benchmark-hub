@@ -4,8 +4,8 @@ import time
 
 steps = [
     [sys.executable, "scripts/01_sql_stack_summary.py"],
-    ["Rscript", "scripts/02_r_bioc_stack_chart.R"],
-    [sys.executable, "scripts/03_verify_all_33_repos.py"],
+    [sys.executable, "scripts/02_audit_repos_via_github_api.py"],
+    ["Rscript", "scripts/03_r_portfolio_charts.R"],
 ]
 
 for cmd in steps:
