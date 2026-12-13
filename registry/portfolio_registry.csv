@@ -34,3 +34,4 @@ sql-biomarker-threshold-decision-tables,SQL,supporting
 computational-biology-ml-portfolio,R,legacy
 herg-qsar-scaffold-split,Python,flagship
 herg-gnn-vs-fingerprints,Python,flagship
+herg-conformal-prediction-under-shift,Python,flagship

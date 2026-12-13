@@ -34,3 +34,4 @@ sql-biomarker-threshold-decision-tables,SQL,supporting,True,True,none,True,True,
 computational-biology-ml-portfolio,R,legacy,True,True,none,True,False,False,0,False,none,False,False,False,none,False,False,main,2026-12-08T10:39:07Z
 herg-qsar-scaffold-split,Python,flagship,True,True,none,True,True,True,2,True,MIT,True,True,True,success,True,True,main,2026-12-13T15:08:03Z
 herg-gnn-vs-fingerprints,Python,flagship,True,True,none,True,True,True,4,True,MIT,True,True,True,success,True,True,main,2026-12-13T15:33:06Z
+herg-conformal-prediction-under-shift,Python,flagship,True,True,none,True,True,True,2,True,MIT,True,True,True,in_progress,True,True,main,2026-12-13T15:56:44Z
