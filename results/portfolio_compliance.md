@@ -1,6 +1,6 @@
 # Portfolio compliance audit
 
-Audited 2026-12-13 14:43 UTC via the GitHub API against the [repository standard](https://github.com/seren-aitchison/seren-aitchison/blob/main/STANDARDS.md). Flagship repositories must pass every column; supporting repositories the first four.
+Audited 2026-12-13 14:52 UTC via the GitHub API against the [repository standard](https://github.com/seren-aitchison/seren-aitchison/blob/main/STANDARDS.md). Flagship repositories must pass every column; supporting repositories the first four.
 
 | Repository | Tier | README | Runner | Results | Licence | Citation | Tests | CI | CI status | Gaps |
 | :--- | :--- | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :--- | :--- |
@@ -15,25 +15,25 @@ Audited 2026-12-13 14:43 UTC via the GitHub API against the [repository standard
 | [`polyglot-omics-sql-bioc-ml`](https://github.com/seren-aitchison/polyglot-omics-sql-bioc-ml) | flagship | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | success | none |
 | [`polyglot-sar-sql-py-r-pipeline`](https://github.com/seren-aitchison/polyglot-sar-sql-py-r-pipeline) | flagship | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | success | none |
 | [`polyglot-reproducible-benchmark-hub`](https://github.com/seren-aitchison/polyglot-reproducible-benchmark-hub) | flagship | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | self | none |
-| [`py-sar-group-cv-applicability-domain`](https://github.com/seren-aitchison/py-sar-group-cv-applicability-domain) | supporting | ✅ | ✅ | ✅ | · | · | · | · | none | license |
-| [`py-pharmacogenomics-calibration-nulls`](https://github.com/seren-aitchison/py-pharmacogenomics-calibration-nulls) | supporting | ✅ | ✅ | ✅ | · | · | · | · | none | license |
-| [`py-single-cell-qc-and-clustering`](https://github.com/seren-aitchison/py-single-cell-qc-and-clustering) | supporting | ✅ | ✅ | ✅ | · | · | · | · | none | license |
-| [`py-multi-omics-integration-qc`](https://github.com/seren-aitchison/py-multi-omics-integration-qc) | supporting | ✅ | ✅ | ✅ | · | · | · | · | none | license |
-| [`py-multiple-testing-and-cv-bias-sim`](https://github.com/seren-aitchison/py-multiple-testing-and-cv-bias-sim) | supporting | ✅ | ✅ | ✅ | · | · | · | · | none | license |
-| [`py-target-prioritization-sensitivity`](https://github.com/seren-aitchison/py-target-prioritization-sensitivity) | supporting | ✅ | ✅ | ✅ | · | · | · | · | none | license |
-| [`py-reproducible-pipeline-runner`](https://github.com/seren-aitchison/py-reproducible-pipeline-runner) | supporting | ✅ | ✅ | ✅ | · | · | · | · | none | license |
-| [`bioc-summarized-experiment-qc`](https://github.com/seren-aitchison/bioc-summarized-experiment-qc) | supporting | ✅ | ✅ | ✅ | · | · | · | · | none | license |
-| [`bioc-differential-expression-fdr`](https://github.com/seren-aitchison/bioc-differential-expression-fdr) | supporting | ✅ | ✅ | ✅ | · | · | · | · | none | license |
-| [`bioc-single-cell-sce-workflow`](https://github.com/seren-aitchison/bioc-single-cell-sce-workflow) | supporting | ✅ | ✅ | ✅ | · | · | · | · | none | license |
-| [`bioc-pathway-enrichment-benchmark`](https://github.com/seren-aitchison/bioc-pathway-enrichment-benchmark) | supporting | ✅ | ✅ | ✅ | · | · | · | · | none | license |
-| [`bioc-multi-assay-integration-se`](https://github.com/seren-aitchison/bioc-multi-assay-integration-se) | supporting | ✅ | ✅ | ✅ | · | · | · | · | none | license |
-| [`bioc-genomic-ranges-and-intervals`](https://github.com/seren-aitchison/bioc-genomic-ranges-and-intervals) | supporting | ✅ | ✅ | ✅ | · | · | · | · | none | license |
-| [`bioc-reproducible-workflow-audit`](https://github.com/seren-aitchison/bioc-reproducible-workflow-audit) | supporting | ✅ | ✅ | ✅ | · | · | · | · | none | license |
-| [`sql-clinical-cohort-and-censoring`](https://github.com/seren-aitchison/sql-clinical-cohort-and-censoring) | supporting | ✅ | ✅ | ✅ | · | · | · | · | none | license |
-| [`sql-screening-assay-and-potency-qc`](https://github.com/seren-aitchison/sql-screening-assay-and-potency-qc) | supporting | ✅ | ✅ | ✅ | · | · | · | · | none | license |
-| [`sql-multi-omics-sample-joins`](https://github.com/seren-aitchison/sql-multi-omics-sample-joins) | supporting | ✅ | ✅ | ✅ | · | · | · | · | none | license |
-| [`sql-window-functions-and-ranking`](https://github.com/seren-aitchison/sql-window-functions-and-ranking) | supporting | ✅ | ✅ | ✅ | · | · | · | · | none | license |
-| [`sql-cv-fold-and-group-split-audit`](https://github.com/seren-aitchison/sql-cv-fold-and-group-split-audit) | supporting | ✅ | ✅ | ✅ | · | · | · | · | none | license |
-| [`sql-pipeline-run-telemetry-warehouse`](https://github.com/seren-aitchison/sql-pipeline-run-telemetry-warehouse) | supporting | ✅ | ✅ | ✅ | · | · | · | · | none | license |
-| [`sql-biomarker-threshold-decision-tables`](https://github.com/seren-aitchison/sql-biomarker-threshold-decision-tables) | supporting | ✅ | ✅ | ✅ | · | · | · | · | none | license |
+| [`py-sar-group-cv-applicability-domain`](https://github.com/seren-aitchison/py-sar-group-cv-applicability-domain) | supporting | ✅ | ✅ | ✅ | ✅ | ✅ | · | · | none | none |
+| [`py-pharmacogenomics-calibration-nulls`](https://github.com/seren-aitchison/py-pharmacogenomics-calibration-nulls) | supporting | ✅ | ✅ | ✅ | ✅ | ✅ | · | · | none | none |
+| [`py-single-cell-qc-and-clustering`](https://github.com/seren-aitchison/py-single-cell-qc-and-clustering) | supporting | ✅ | ✅ | ✅ | ✅ | ✅ | · | · | none | none |
+| [`py-multi-omics-integration-qc`](https://github.com/seren-aitchison/py-multi-omics-integration-qc) | supporting | ✅ | ✅ | ✅ | ✅ | ✅ | · | · | none | none |
+| [`py-multiple-testing-and-cv-bias-sim`](https://github.com/seren-aitchison/py-multiple-testing-and-cv-bias-sim) | supporting | ✅ | ✅ | ✅ | ✅ | ✅ | · | · | none | none |
+| [`py-target-prioritization-sensitivity`](https://github.com/seren-aitchison/py-target-prioritization-sensitivity) | supporting | ✅ | ✅ | ✅ | ✅ | ✅ | · | · | none | none |
+| [`py-reproducible-pipeline-runner`](https://github.com/seren-aitchison/py-reproducible-pipeline-runner) | supporting | ✅ | ✅ | ✅ | ✅ | ✅ | · | · | none | none |
+| [`bioc-summarized-experiment-qc`](https://github.com/seren-aitchison/bioc-summarized-experiment-qc) | supporting | ✅ | ✅ | ✅ | ✅ | ✅ | · | · | none | none |
+| [`bioc-differential-expression-fdr`](https://github.com/seren-aitchison/bioc-differential-expression-fdr) | supporting | ✅ | ✅ | ✅ | ✅ | ✅ | · | · | none | none |
+| [`bioc-single-cell-sce-workflow`](https://github.com/seren-aitchison/bioc-single-cell-sce-workflow) | supporting | ✅ | ✅ | ✅ | ✅ | ✅ | · | · | none | none |
+| [`bioc-pathway-enrichment-benchmark`](https://github.com/seren-aitchison/bioc-pathway-enrichment-benchmark) | supporting | ✅ | ✅ | ✅ | ✅ | ✅ | · | · | none | none |
+| [`bioc-multi-assay-integration-se`](https://github.com/seren-aitchison/bioc-multi-assay-integration-se) | supporting | ✅ | ✅ | ✅ | ✅ | ✅ | · | · | none | none |
+| [`bioc-genomic-ranges-and-intervals`](https://github.com/seren-aitchison/bioc-genomic-ranges-and-intervals) | supporting | ✅ | ✅ | ✅ | ✅ | ✅ | · | · | none | none |
+| [`bioc-reproducible-workflow-audit`](https://github.com/seren-aitchison/bioc-reproducible-workflow-audit) | supporting | ✅ | ✅ | ✅ | ✅ | ✅ | · | · | none | none |
+| [`sql-clinical-cohort-and-censoring`](https://github.com/seren-aitchison/sql-clinical-cohort-and-censoring) | supporting | ✅ | ✅ | ✅ | ✅ | ✅ | · | · | none | none |
+| [`sql-screening-assay-and-potency-qc`](https://github.com/seren-aitchison/sql-screening-assay-and-potency-qc) | supporting | ✅ | ✅ | ✅ | ✅ | ✅ | · | · | none | none |
+| [`sql-multi-omics-sample-joins`](https://github.com/seren-aitchison/sql-multi-omics-sample-joins) | supporting | ✅ | ✅ | ✅ | ✅ | ✅ | · | · | none | none |
+| [`sql-window-functions-and-ranking`](https://github.com/seren-aitchison/sql-window-functions-and-ranking) | supporting | ✅ | ✅ | ✅ | ✅ | ✅ | · | · | none | none |
+| [`sql-cv-fold-and-group-split-audit`](https://github.com/seren-aitchison/sql-cv-fold-and-group-split-audit) | supporting | ✅ | ✅ | ✅ | ✅ | ✅ | · | · | none | none |
+| [`sql-pipeline-run-telemetry-warehouse`](https://github.com/seren-aitchison/sql-pipeline-run-telemetry-warehouse) | supporting | ✅ | ✅ | ✅ | ✅ | ✅ | · | · | none | none |
+| [`sql-biomarker-threshold-decision-tables`](https://github.com/seren-aitchison/sql-biomarker-threshold-decision-tables) | supporting | ✅ | ✅ | ✅ | ✅ | ✅ | · | · | none | none |
 | [`computational-biology-ml-portfolio`](https://github.com/seren-aitchison/computational-biology-ml-portfolio) | legacy | ✅ | · | · | · | · | · | · | none | none |
