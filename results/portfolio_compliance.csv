@@ -32,4 +32,4 @@ sql-cv-fold-and-group-split-audit,SQL,supporting,True,True,none,True,True,True,1
 sql-pipeline-run-telemetry-warehouse,SQL,supporting,True,True,none,True,True,True,1,True,MIT,True,False,False,none,False,True,main,2026-12-13T14:48:45Z
 sql-biomarker-threshold-decision-tables,SQL,supporting,True,True,none,True,True,True,1,True,MIT,True,False,False,none,False,True,main,2026-12-13T14:49:03Z
 computational-biology-ml-portfolio,R,legacy,True,True,none,True,False,False,0,False,none,False,False,False,none,False,False,main,2026-12-08T10:39:07Z
-herg-qsar-scaffold-split,Python,flagship,True,True,none,True,True,True,2,True,MIT,True,True,True,in_progress,True,True,main,2026-12-13T15:08:03Z
+herg-qsar-scaffold-split,Python,flagship,True,True,none,True,True,True,2,True,MIT,True,True,True,success,True,True,main,2026-12-13T15:08:03Z
