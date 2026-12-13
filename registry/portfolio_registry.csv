@@ -33,3 +33,4 @@ sql-pipeline-run-telemetry-warehouse,SQL,supporting
 sql-biomarker-threshold-decision-tables,SQL,supporting
 computational-biology-ml-portfolio,R,legacy
 herg-qsar-scaffold-split,Python,flagship
+herg-gnn-vs-fingerprints,Python,flagship
