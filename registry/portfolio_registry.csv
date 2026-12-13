@@ -32,3 +32,4 @@ sql-cv-fold-and-group-split-audit,SQL,supporting
 sql-pipeline-run-telemetry-warehouse,SQL,supporting
 sql-biomarker-threshold-decision-tables,SQL,supporting
 computational-biology-ml-portfolio,R,legacy
+herg-qsar-scaffold-split,Python,flagship

@@ -1,6 +1,6 @@
 # Portfolio compliance audit
 
-Audited 2026-12-13 14:52 UTC via the GitHub API against the [repository standard](https://github.com/seren-aitchison/seren-aitchison/blob/main/STANDARDS.md). Flagship repositories must pass every column; supporting repositories the first four.
+Audited 2026-12-13 15:09 UTC via the GitHub API against the [repository standard](https://github.com/seren-aitchison/seren-aitchison/blob/main/STANDARDS.md). Flagship repositories must pass every column; supporting repositories the first four.
 
 | Repository | Tier | README | Runner | Results | Licence | Citation | Tests | CI | CI status | Gaps |
 | :--- | :--- | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :--- | :--- |
@@ -37,3 +37,4 @@ Audited 2026-12-13 14:52 UTC via the GitHub API against the [repository standard
 | [`sql-pipeline-run-telemetry-warehouse`](https://github.com/seren-aitchison/sql-pipeline-run-telemetry-warehouse) | supporting | ✅ | ✅ | ✅ | ✅ | ✅ | · | · | none | none |
 | [`sql-biomarker-threshold-decision-tables`](https://github.com/seren-aitchison/sql-biomarker-threshold-decision-tables) | supporting | ✅ | ✅ | ✅ | ✅ | ✅ | · | · | none | none |
 | [`computational-biology-ml-portfolio`](https://github.com/seren-aitchison/computational-biology-ml-portfolio) | legacy | ✅ | · | · | · | · | · | · | none | none |
+| [`herg-qsar-scaffold-split`](https://github.com/seren-aitchison/herg-qsar-scaffold-split) | flagship | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | in_progress | none |

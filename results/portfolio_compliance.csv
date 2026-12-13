@@ -1,14 +1,14 @@
 repo_name,stack,tier,exists,meets_standard,gaps,has_readme,has_runner,has_results,n_result_files,has_license,license_spdx,has_citation,has_tests,has_ci,ci_status,ci_ok,description_set,default_branch,last_push
-statistical-methods-and-cv-bias-benchmark,R,flagship,True,True,none,True,True,True,8,True,NOASSERTION,True,True,True,success,True,True,main,2026-12-13T14:18:27Z
-cheminformatics-sar-and-potency-ml,R,flagship,True,True,none,True,True,True,19,True,NOASSERTION,True,True,True,success,True,True,main,2026-12-13T14:18:31Z
-bioinformatics-curve-model,R,flagship,True,True,none,True,True,True,33,True,NOASSERTION,True,True,True,success,True,True,main,2026-12-13T14:18:34Z
-pharmacogenomics-drug-response-ml,R,flagship,True,True,none,True,True,True,29,True,NOASSERTION,True,True,True,success,True,True,main,2026-12-13T14:14:08Z
-biomarker-evaluation-and-decision-auditing,R,flagship,True,True,none,True,True,True,5,True,NOASSERTION,True,True,True,success,True,True,main,2026-12-13T14:14:13Z
-multi-omics-integration-and-biomarker-qc,R,flagship,True,True,none,True,True,True,9,True,NOASSERTION,True,True,True,success,True,True,main,2026-12-13T14:14:19Z
-single-cell-expression-qc-and-clustering,R,flagship,True,True,none,True,True,True,25,True,NOASSERTION,True,True,True,success,True,True,main,2026-12-13T14:14:22Z
-target-prioritization-and-pathway-scoring,R,flagship,True,True,none,True,True,True,5,True,NOASSERTION,True,True,True,success,True,True,main,2026-12-13T14:14:24Z
-polyglot-omics-sql-bioc-ml,Polyglot,flagship,True,True,none,True,True,True,7,True,NOASSERTION,True,True,True,success,True,True,main,2026-12-13T14:14:25Z
-polyglot-sar-sql-py-r-pipeline,Polyglot,flagship,True,True,none,True,True,True,4,True,NOASSERTION,True,True,True,success,True,True,main,2026-12-13T14:18:37Z
+statistical-methods-and-cv-bias-benchmark,R,flagship,True,True,none,True,True,True,8,True,MIT,True,True,True,success,True,True,main,2026-12-13T14:53:36Z
+cheminformatics-sar-and-potency-ml,R,flagship,True,True,none,True,True,True,19,True,MIT,True,True,True,success,True,True,main,2026-12-13T14:53:39Z
+bioinformatics-curve-model,R,flagship,True,True,none,True,True,True,33,True,MIT,True,True,True,success,True,True,main,2026-12-13T14:53:41Z
+pharmacogenomics-drug-response-ml,R,flagship,True,True,none,True,True,True,29,True,MIT,True,True,True,success,True,True,main,2026-12-13T14:53:43Z
+biomarker-evaluation-and-decision-auditing,R,flagship,True,True,none,True,True,True,5,True,MIT,True,True,True,success,True,True,main,2026-12-13T14:53:46Z
+multi-omics-integration-and-biomarker-qc,R,flagship,True,True,none,True,True,True,9,True,MIT,True,True,True,success,True,True,main,2026-12-13T14:53:49Z
+single-cell-expression-qc-and-clustering,R,flagship,True,True,none,True,True,True,25,True,MIT,True,True,True,success,True,True,main,2026-12-13T14:53:52Z
+target-prioritization-and-pathway-scoring,R,flagship,True,True,none,True,True,True,5,True,MIT,True,True,True,success,True,True,main,2026-12-13T14:53:54Z
+polyglot-omics-sql-bioc-ml,Polyglot,flagship,True,True,none,True,True,True,7,True,MIT,True,True,True,success,True,True,main,2026-12-13T14:53:57Z
+polyglot-sar-sql-py-r-pipeline,Polyglot,flagship,True,True,none,True,True,True,4,True,MIT,True,True,True,success,True,True,main,2026-12-13T14:53:59Z
 polyglot-reproducible-benchmark-hub,Polyglot,flagship,True,True,none,True,True,True,6,True,see LICENSE,True,True,True,self,True,True,main,this run
 py-sar-group-cv-applicability-domain,Python,supporting,True,True,none,True,True,True,3,True,MIT,True,False,False,none,False,True,main,2026-12-13T14:47:13Z
 py-pharmacogenomics-calibration-nulls,Python,supporting,True,True,none,True,True,True,2,True,MIT,True,False,False,none,False,True,main,2026-12-13T14:47:18Z
@@ -32,3 +32,4 @@ sql-cv-fold-and-group-split-audit,SQL,supporting,True,True,none,True,True,True,1
 sql-pipeline-run-telemetry-warehouse,SQL,supporting,True,True,none,True,True,True,1,True,MIT,True,False,False,none,False,True,main,2026-12-13T14:48:45Z
 sql-biomarker-threshold-decision-tables,SQL,supporting,True,True,none,True,True,True,1,True,MIT,True,False,False,none,False,True,main,2026-12-13T14:49:03Z
 computational-biology-ml-portfolio,R,legacy,True,True,none,True,False,False,0,False,none,False,False,False,none,False,False,main,2026-12-08T10:39:07Z
+herg-qsar-scaffold-split,Python,flagship,True,True,none,True,True,True,2,True,MIT,True,True,True,in_progress,True,True,main,2026-12-13T15:08:03Z
