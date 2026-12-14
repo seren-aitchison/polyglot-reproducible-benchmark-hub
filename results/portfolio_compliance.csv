@@ -37,3 +37,4 @@ herg-gnn-vs-fingerprints,Python,flagship,True,True,none,True,True,True,4,True,MI
 herg-conformal-prediction-under-shift,Python,flagship,True,True,none,True,True,True,2,True,MIT,True,True,True,success,True,True,main,2026-12-13T15:56:44Z
 protein-function-esm-vs-composition,Python,flagship,True,True,none,True,True,True,2,True,MIT,True,True,True,success,True,True,main,2026-12-14T16:51:16Z
 admet-multi-endpoint-benchmark,Python,flagship,True,True,none,True,True,True,2,True,MIT,True,True,True,success,True,True,main,2026-12-14T17:08:31Z
+herg-active-learning,python,flagship,True,False,citation,True,True,True,2,True,MIT,False,True,True,success,True,True,main,2026-12-14T18:03:14Z
