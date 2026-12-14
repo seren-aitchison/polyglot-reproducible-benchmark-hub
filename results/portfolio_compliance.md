@@ -1,6 +1,6 @@
 # Portfolio compliance audit
 
-Audited 2026-12-14 17:09 UTC via the GitHub API against the [repository standard](https://github.com/seren-aitchison/seren-aitchison/blob/main/STANDARDS.md). Flagship repositories must pass every column; supporting repositories the first four.
+Audited 2026-12-14 17:13 UTC via the GitHub API against the [repository standard](https://github.com/seren-aitchison/seren-aitchison/blob/main/STANDARDS.md). Flagship repositories must pass every column; supporting repositories the first four.
 
 | Repository | Tier | README | Runner | Results | Licence | Citation | Tests | CI | CI status | Gaps |
 | :--- | :--- | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :--- | :--- |
@@ -41,4 +41,4 @@ Audited 2026-12-14 17:09 UTC via the GitHub API against the [repository standard
 | [`herg-gnn-vs-fingerprints`](https://github.com/seren-aitchison/herg-gnn-vs-fingerprints) | flagship | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | success | none |
 | [`herg-conformal-prediction-under-shift`](https://github.com/seren-aitchison/herg-conformal-prediction-under-shift) | flagship | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | success | none |
 | [`protein-function-esm-vs-composition`](https://github.com/seren-aitchison/protein-function-esm-vs-composition) | flagship | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | success | none |
-| [`admet-multi-endpoint-benchmark`](https://github.com/seren-aitchison/admet-multi-endpoint-benchmark) | flagship | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | in_progress | none |
+| [`admet-multi-endpoint-benchmark`](https://github.com/seren-aitchison/admet-multi-endpoint-benchmark) | flagship | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | success | none |
