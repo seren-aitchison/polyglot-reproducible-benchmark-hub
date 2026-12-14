@@ -1,6 +1,6 @@
 # Portfolio compliance audit
 
-Audited 2026-12-14 17:13 UTC via the GitHub API against the [repository standard](https://github.com/seren-aitchison/seren-aitchison/blob/main/STANDARDS.md). Flagship repositories must pass every column; supporting repositories the first four.
+Audited 2026-12-14 17:17 UTC via the GitHub API against the [repository standard](https://github.com/seren-aitchison/seren-aitchison/blob/main/STANDARDS.md). Flagship repositories must pass every column; supporting repositories the first four.
 
 | Repository | Tier | README | Runner | Results | Licence | Citation | Tests | CI | CI status | Gaps |
 | :--- | :--- | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :--- | :--- |
