@@ -35,3 +35,4 @@ computational-biology-ml-portfolio,R,legacy,True,True,none,True,False,False,0,Fa
 herg-qsar-scaffold-split,Python,flagship,True,True,none,True,True,True,2,True,MIT,True,True,True,success,True,True,main,2026-12-13T15:08:03Z
 herg-gnn-vs-fingerprints,Python,flagship,True,True,none,True,True,True,4,True,MIT,True,True,True,success,True,True,main,2026-12-13T15:33:06Z
 herg-conformal-prediction-under-shift,Python,flagship,True,True,none,True,True,True,2,True,MIT,True,True,True,success,True,True,main,2026-12-13T15:56:44Z
+protein-function-esm-vs-composition,Python,flagship,True,True,none,True,True,True,2,True,MIT,True,True,True,success,True,True,main,2026-12-14T16:51:16Z
